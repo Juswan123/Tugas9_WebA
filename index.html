@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cara Kerja Internet</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Cara Kerja Internet</h1>
+        <p>Memahami komponen utama dan cara kerja jaringan global</p>
+    </header>
+
+    <nav>
+        <a href="#umum">Cara Kerja Internet</a>
+        <a href="#http">HTTP & HTTPS</a>
+        <a href="#domain">Nama Domain</a>
+        <a href="#hosting">Hosting</a>
+        <a href="#dns">DNS</a>
+        <a href="#browser">Browser</a>
+    </nav>
+
+    <section id="umum">
+        <h2>Cara Kerja Internet Secara Umum</h2>
+        <img src="assets/img-internet.jpg" alt="Diagram cara kerja internet" class="gambar">
+        <p>Internet bekerja berdasarkan prinsip <strong>pengiriman data dalam bentuk paket (packet switching)</strong>. Setiap kali kamu membuka situs, mengirim pesan, atau menonton video, data dikirimkan dalam bentuk paket-paket kecil yang berisi alamat sumber, alamat tujuan, dan potongan data. Paket-paket ini dikirim melewati berbagai router dan server hingga sampai ke tujuan.</p>
+        <p>Router bertugas memilih <strong>jalur tercepat dan paling efisien</strong> agar paket sampai ke tujuan. Begitu sampai, semua paket disusun kembali menjadi data utuh. Karena itu kamu bisa menonton video tanpa tahu bahwa datanya melewati ribuan kilometer kabel bawah laut dan satelit.</p>
+        <p>Komponen utama internet meliputi <strong>client</strong> (pengguna), <strong>server</strong> (penyedia data), <strong>router dan modem</strong> (penghubung jaringan), serta <strong>ISP</strong> (penyedia layanan internet). Semua perangkat ini berkomunikasi menggunakan protokol standar <strong>TCP/IP</strong>.</p>
+        <div class="ref">Referensi: <a href="https://www.cloudeka.id/id/berita/tips-trik/cara-kerja-internet/" target="_blank">Cloudeka - Cara Kerja Internet</a></div>
+    </section>
+
+    <section id="http">
+        <h2>HTTP dan HTTPS</h2>
+        <img src="assets/img-http.jpg" alt="Ilustrasi HTTPS" class="gambar">
+        <p><strong>HTTP (HyperText Transfer Protocol)</strong> adalah protokol yang digunakan untuk mengirim dan menerima data di web. Ketika pengguna mengetik alamat web, browser mengirim <em>request</em> ke server, lalu server merespons dengan <em>response</em> berupa halaman web yang berisi file HTML, CSS, dan JavaScript.</p>
+        <p>Namun, HTTP biasa tidak aman karena data dikirim dalam bentuk teks terbuka yang dapat disadap oleh pihak ketiga.</p>
+        <p><strong>HTTPS (HTTP Secure)</strong> adalah versi aman dari HTTP yang menggunakan enkripsi SSL/TLS untuk melindungi data antara browser dan server. Dengan HTTPS, data seperti password atau informasi pribadi menjadi terenkripsi dan tidak bisa dibaca sembarangan. Selain itu, HTTPS juga memastikan bahwa situs yang diakses benar-benar asli.</p>
+        <div class="ref">Referensi: <a href="https://developer.mozilla.org/id/docs/Web/HTTP/Overview" target="_blank">MDN Web Docs - HTTP Overview</a></div>
+    </section>
+
+    <section id="domain">
+        <h2>Nama Domain</h2>
+        <img src="assets/img-domain.jpg" alt="Struktur nama domain" class="gambar">
+        <p><strong>Nama domain</strong> adalah alamat unik yang digunakan untuk mengidentifikasi situs web di internet, seperti <em>www.google.com</em>. Domain memudahkan pengguna agar tidak perlu mengingat alamat IP numerik seperti <em>142.250.190.14</em>.</p>
+        <p>Saat pengguna mengetik nama domain, sistem akan mencocokkannya dengan alamat IP yang sesuai melalui DNS. Struktur domain biasanya terdiri atas tiga bagian: <em>www</em> (subdomain), <em>nama situs</em> (domain utama), dan <em>.com</em> (top-level domain).</p>
+        <p>Contoh: <em>www.unhas.ac.id</em> → <strong>id</strong> adalah kode negara, <strong>ac</strong> untuk institusi akademik, dan <strong>unhas</strong> adalah nama institusinya.</p>
+        <div class="ref">Referensi: <a href="https://www.hostinger.co.id/tutorial/apa-itu-domain" target="_blank">Hostinger - Apa Itu Domain</a></div>
+    </section>
+
+    <section id="hosting">
+        <h2>Hosting</h2>
+        <img src="assets/img-hosting.jpg" alt="Server hosting" class="gambar">
+        <p><strong>Hosting</strong> adalah layanan penyimpanan file situs web di server agar dapat diakses kapan saja melalui internet. Saat pengguna membuka situs, browser akan mengambil file dari server hosting dan menampilkannya di layar.</p>
+        <p>Ada beberapa jenis hosting, yaitu:</p>
+        <ul>
+            <li><strong>Shared Hosting:</strong> banyak situs berbagi satu server, biayanya murah namun performanya terbatas.</li>
+            <li><strong>VPS (Virtual Private Server):</strong> sumber daya server dibagi secara virtual, memberikan kendali lebih besar.</li>
+            <li><strong>Dedicated Server:</strong> seluruh server digunakan oleh satu pengguna.</li>
+            <li><strong>Cloud Hosting:</strong> menggunakan beberapa server secara bersamaan untuk performa yang stabil.</li>
+        </ul>
+        <p>Hosting bisa diibaratkan sebagai rumah tempat menyimpan file website, sedangkan domain adalah alamat rumahnya.</p>
+        <div class="ref">Referensi: <a href="https://www.niagahoster.co.id/blog/apa-itu-hosting/" target="_blank">Niagahoster - Apa Itu Hosting</a></div>
+    </section>
+
+    <section id="dns">
+        <h2>DNS (Domain Name System)</h2>
+        <img src="assets/img-dns.jpg" alt="Proses kerja DNS" class="gambar">
+        <p><strong>DNS</strong> berfungsi sebagai penerjemah nama domain menjadi alamat IP. Tanpa DNS, pengguna harus mengetikkan alamat IP numerik setiap kali ingin mengunjungi situs web.</p>
+        <p>Proses kerja DNS adalah sebagai berikut:</p>
+        <ol>
+            <li>Pengguna mengetik nama domain, misalnya <em>www.google.com</em>.</li>
+            <li>Browser memeriksa cache lokal apakah sudah tahu alamat IP-nya.</li>
+            <li>Jika tidak, browser meminta bantuan ke <em>DNS Resolver</em> milik ISP.</li>
+            <li>Resolver menghubungi <em>Root Server</em>, lalu <em>TLD Server</em> (.com, .id, dll), hingga menemukan <em>Authoritative DNS Server</em> milik situs tersebut.</li>
+            <li>Server DNS memberikan alamat IP dan browser menghubungi server tujuan.</li>
+        </ol>
+        <p>Seluruh proses ini terjadi dalam waktu kurang dari satu detik.</p>
+        <div class="ref">Referensi: <a href="https://www.cloudflare.com/learning/dns/what-is-dns/" target="_blank">Cloudflare - What is DNS?</a></div>
+    </section>
+
+    <section id="browser">
+        <h2>Browser</h2>
+        <img src="assets/img-browser.jpg" alt="Tampilan browser" class="gambar">
+        <p><strong>Browser</strong> adalah aplikasi yang digunakan untuk mengakses dan menampilkan halaman web. Contohnya Google Chrome, Mozilla Firefox, Microsoft Edge, dan Safari.</p>
+        <p>Cara kerja browser meliputi beberapa tahap:</p>
+        <ul>
+            <li><strong>Parsing:</strong> Browser membaca dan menganalisis struktur file HTML untuk membentuk dokumen yang disebut DOM (Document Object Model).</li>
+            <li><strong>Rendering:</strong> Browser menggunakan CSS untuk menentukan tampilan visual seperti warna, ukuran, dan posisi elemen.</li>
+            <li><strong>JavaScript Execution:</strong> Browser menjalankan kode JavaScript untuk membuat halaman menjadi interaktif.</li>
+            <li><strong>Display:</strong> Browser menggambar hasil akhir ke layar pengguna.</li>
+        </ul>
+        <p>Browser juga menyimpan <em>cache</em> dan <em>cookies</em> untuk mempercepat pemuatan halaman di kunjungan berikutnya. Dengan demikian, browser berfungsi sebagai jembatan antara pengguna dan dunia web.</p>
+        <div class="ref">Referensi: <a href="https://developer.mozilla.org/id/docs/Learn/Common_questions/What_is_a_web_browser" target="_blank">MDN Web Docs - Apa Itu Web Browser?</a></div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 - Website Edukasi Cara Kerja Internet</p>
+    </footer>
+</body>
+</html>
